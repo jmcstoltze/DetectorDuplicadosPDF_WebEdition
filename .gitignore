@@ -1,0 +1,86 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Django
+db.sqlite3
+*.log
+*.pot
+*.pyc
+local_settings.py
+media/
+staticfiles/
+*.pid
+
+# Docker
+*.pid
+docker-compose.override.yml
+*.tar.gz
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/media/
+backend/staticfiles/
+backend/static/
+backend/*.pyc
+backend/.env
+
+# Frontend
+frontend/build/
+frontend/node_modules/
+frontend/.env
+
+# Logs
+logs/
+*.log
+
+# Backup
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporales
+inspeccion_duplicados/
+temp/
